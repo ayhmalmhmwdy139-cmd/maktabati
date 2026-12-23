@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ayha-123.github.io/maktabati/sitemap.xml
